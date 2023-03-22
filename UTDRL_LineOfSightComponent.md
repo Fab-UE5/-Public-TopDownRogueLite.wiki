@@ -3,6 +3,7 @@ The system will trace the space in front of the character. With the resulting hi
 
 ![image](https://user-images.githubusercontent.com/48155922/226841011-41af26d6-b5c1-4774-a639-0c098f03cc20.png)
 
+## Data Structure
 The following is a structure parameter used to control the component.
 
 ![image](https://user-images.githubusercontent.com/48155922/226839748-72d68970-8631-47fd-976e-de310862306a.png)
