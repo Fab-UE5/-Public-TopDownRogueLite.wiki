@@ -68,3 +68,13 @@ When controlled by a player, the character will trace visibility between the cam
 **PostProcess Avoid**: List of classes to avoid when deciding if the system should enable the PostProcess outliner.
 
 ![image](https://user-images.githubusercontent.com/48155922/226828788-ee0d3f60-0bb8-4814-afaf-1e9df61064b7.png)
+
+## PostProcess
+
+![image](https://user-images.githubusercontent.com/48155922/226829026-b61ed0c0-756f-4163-a86e-bb2f65adbc6d.png)
+
+PostProcess for:
+* Outlines
+* Sight Mask
+
+![image](https://user-images.githubusercontent.com/48155922/226829447-d8b21f60-1a72-4a7c-9ae8-e56cf64c6aa0.png)
