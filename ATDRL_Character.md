@@ -20,6 +20,7 @@ Inventory slots can be set and modified, the max amount is 256 since the variabl
 
 ### Functions
 ![image](https://user-images.githubusercontent.com/48155922/226830677-f5f03d9b-1db2-41ed-b7f0-bf007ed98d88.png)
+![image](https://user-images.githubusercontent.com/48155922/226831589-54143f1b-4853-4422-9f93-45cc5ec8df3d.png)
 
 ## Abilities
 This character natively integrates the [Gameplay Ability System](https://docs.unrealengine.com/5.0/en-US/gameplay-ability-system-for-unreal-engine/)  and uses it for assigning or denying any native input.
@@ -94,4 +95,6 @@ Used to set the Current Health on spawn and place a limit when the character get
 
 ### Functions 
 ![image](https://user-images.githubusercontent.com/48155922/226831334-0ff2cdcc-8e57-4857-af2d-5eb07774d28c.png)
+![image](https://user-images.githubusercontent.com/48155922/226831454-c6ba15cf-b982-4fc5-ae6e-00cd10cf97eb.png)
+
 
