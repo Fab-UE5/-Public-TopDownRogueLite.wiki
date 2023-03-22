@@ -18,6 +18,9 @@ Inventory slots can be set and modified, the max amount is 256 since the variabl
 
 ![image](https://user-images.githubusercontent.com/48155922/226805517-187be0f7-0c3c-4bf6-a070-ba26f5700f4b.png)
 
+### Functions
+![image](https://user-images.githubusercontent.com/48155922/226830677-f5f03d9b-1db2-41ed-b7f0-bf007ed98d88.png)
+
 ## Abilities
 This character natively integrates the [Gameplay Ability System](https://docs.unrealengine.com/5.0/en-US/gameplay-ability-system-for-unreal-engine/)  and uses it for assigning or denying any native input.
 
@@ -48,6 +51,9 @@ The **"Default Damage Knockback"** is a stun effect the character will apply whe
 ![image](https://user-images.githubusercontent.com/48155922/226817122-5891e249-6297-4679-91ae-ebbdf39dba25.png)
 
 **Default Knockback Montages** is a list of montages to randomly use, this will override "StunAnimationLoop"
+
+### Functions
+![image](https://user-images.githubusercontent.com/48155922/226831064-01045a09-9a83-495c-b629-fe6979bd2655.png)
 
 ## Trace Occlusion
 
@@ -85,3 +91,7 @@ Currently, the only variable related to the health is the MaxHealt float value. 
 Used to set the Current Health on spawn and place a limit when the character gets healed.
 
 ![image](https://user-images.githubusercontent.com/48155922/226830099-f048b643-86b5-4f1e-bffa-1d776ffa5455.png)
+
+### Functions 
+![image](https://user-images.githubusercontent.com/48155922/226831334-0ff2cdcc-8e57-4857-af2d-5eb07774d28c.png)
+
