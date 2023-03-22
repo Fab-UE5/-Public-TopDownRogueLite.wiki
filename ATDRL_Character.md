@@ -49,3 +49,8 @@ The **"Default Damage Knockback"** is a stun effect the character will apply whe
 
 **Default Knockback Montages** is a list of montages to randomly use, this will override "StunAnimationLoop"
 
+## Trace Occlusion
+
+When controlled by a player, the character will trace visibility between the camera and the character. When colliding with a visual component affected by a UTDRL_CameraOcclusionComponent.
+
+![image](https://user-images.githubusercontent.com/48155922/226819113-8131b13d-27b9-4ac7-86f6-c9a6d7cfc6e5.png)
