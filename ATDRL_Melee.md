@@ -38,7 +38,7 @@ Supported shapes are:
 ![image](https://user-images.githubusercontent.com/48155922/226882671-b41b950e-a4c9-412d-bff0-eeb8fca3c7d7.png)
 
 ### Damage Body Attach Socket
-You can set a custom socket/bone this body will be attached to, once it's equipped, by simply adding a tag to the component with the name of the socket in it.
+You can set a custom socket/bone the collision component will be attached to, once it's equipped, by simply adding a tag to the component with the name of the socket in it.
 
 ![image](https://user-images.githubusercontent.com/48155922/226883781-9a01819f-38e8-4b3b-be65-d5094a308fb3.png)
 
