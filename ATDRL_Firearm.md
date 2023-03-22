@@ -20,6 +20,6 @@ The main functionality of this class is spawning instances derived from the ATDR
 * **Max Ammo**: Max amount of ammo in the "bag"
 * **Magazine Size**: Max amount of ammo in the magazine
 * **Reload Time**: Time needed to reload this weapon
-* **Loudness**: 
-* **Noise Tag**:
-* **Ammo Tag**: 
+* **Loudness**: Noise loudness when firing (but not hitting, check the projectile class for that)
+* **Noise Tag**: Noise tag when attacking (used for AI perception)
+* **Ammo Tag**: Tag used to pair ammo pickup (see ATDRL_Ammo)
