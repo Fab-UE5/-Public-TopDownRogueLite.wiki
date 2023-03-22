@@ -28,3 +28,17 @@ Abilities are fully exposed to blueprints, the system can easily be expanded or 
 ![Example Drop](https://user-images.githubusercontent.com/48155922/226807126-876e0920-ae6a-43e6-9cdf-1692b1e865dc.png)
  
 **Default Attribute Effect** is a [Gameplay Effects](https://docs.unrealengine.com/5.1/en-US/gameplay-attributes-and-gameplay-effects-for-the-gameplay-ability-system-in-unreal-engine/) applied to the character when it spawns. (C++ is required for _Gameplay Attributes_, for this reason it's not used as core system).
+
+## Stun
+When the character gets hit, a brief "Stun" effect can be applied as part of the combat system.
+The **"Default Damage Knockback"** is a stun effect the character will apply when getting hit.
+
+![image](https://user-images.githubusercontent.com/48155922/226816566-1cee052b-5773-472c-a598-83bd12b85df1.png)
+
+**Time**: Duration of this stun
+**Force**: Pushback force (it will use the direction fed into the function)
+**StunAnimationLoop**: Will use this animation while it's stunned
+**DropWeapon**: Should drop the current weapon (excluding the main weapon) when this stun happen?
+
+![image](https://user-images.githubusercontent.com/48155922/226817122-5891e249-6297-4679-91ae-ebbdf39dba25.png)
+
