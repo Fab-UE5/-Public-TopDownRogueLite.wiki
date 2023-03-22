@@ -1,0 +1,13 @@
+## Inputs
+This is the default Player Controller class for this template. Its main function is handling the player's inputs.
+
+![image](https://user-images.githubusercontent.com/48155922/226852544-5b4b2d7c-e33a-44d1-937e-644c13122cd4.png)
+
+All of which are exposed to blueprints:
+
+![image](https://user-images.githubusercontent.com/48155922/226853061-df48cbd9-cae8-4cd8-b9b5-1f3fce57f2f9.png)
+
+## Spawn Overlapping
+This is a NativeBlueprintEvent fired each time the controller character overlaps a PlayersSpawnArea (usually used as checkpoints)
+
+![image](https://user-images.githubusercontent.com/48155922/226853599-2cbde48a-889e-4b46-bfa1-ebe7f482aae0.png)
