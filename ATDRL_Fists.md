@@ -1,0 +1,11 @@
+Parent: [ATDRL_Melee](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/ATDRL_Melee)
+
+***
+
+This item doesn't have a visual component (static mesh) set.
+
+It has 2 collision components, one for each hand.
+
+Each component has a Component Tag with the bone name of each hand.
+
+![image](https://user-images.githubusercontent.com/48155922/226885571-858bcde8-b3ce-448c-b0cc-a1b8d04d1c89.png)
