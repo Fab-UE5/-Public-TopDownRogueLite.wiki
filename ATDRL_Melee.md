@@ -45,6 +45,10 @@ You can set a custom socket/bone the collision component will be attached to, on
 ![image](https://user-images.githubusercontent.com/48155922/226884645-3c370634-9f07-4f41-bb13-d3ede2ef1055.png)
 
 ### Primary Action - Attack
+All the logics for the melee attack system are handle through C++ scripting, so you'll just need to handle the start and stop attack functions.
 
 ![image](https://user-images.githubusercontent.com/48155922/227025473-53056200-c61b-4605-9e2d-1a22e2cda8cf.png)
 
+By default, in this template the Primary Action will trigger the main melee attack, while the Secondary and R actions are free and can be used to introduce new mechanics.
+
+![image](https://user-images.githubusercontent.com/48155922/227026628-e7c08ef4-62d8-48a9-acfb-6dd65e9606aa.png)
