@@ -42,3 +42,4 @@ You can set a custom socket/bone the collision component will be attached to, on
 
 ![image](https://user-images.githubusercontent.com/48155922/226883781-9a01819f-38e8-4b3b-be65-d5094a308fb3.png)
 
+![image](https://user-images.githubusercontent.com/48155922/226884645-3c370634-9f07-4f41-bb13-d3ede2ef1055.png)
