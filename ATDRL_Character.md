@@ -11,3 +11,20 @@ The main inventory is expressed as the action bar. Each item stored in this inve
 Inventory slots can be set and modified, the max amount is 256 since the variable is [uint8](https://docs.unrealengine.com/5.1/en-US/ProgrammingAndScripting/GameplayArchitecture/Properties/).
 
 **Default Weapon Class** is the Main Weapon for a given character. By default the main weapon for this project is “**Fists**”, but you might want something different like in _Fortnite_, where the equivalent would be the [Pickaxe](https://fortnite.fandom.com/wiki/Harvesting_Tools). This weapon can’t be dropped and will disappear with the character after death.
+
+**Item Trace Radius** will determinate the area around the target for a pickup interaction.
+
+**Trace for Items Channels** is the list of trace channels to test for items around the player.
+
+![image](https://user-images.githubusercontent.com/48155922/226805517-187be0f7-0c3c-4bf6-a070-ba26f5700f4b.png)
+
+## Abilities
+This character natively integrates the [Gameplay Ability System](https://docs.unrealengine.com/5.0/en-US/gameplay-ability-system-for-unreal-engine/)  and uses it for assigning or denying any native input.
+
+![image](https://user-images.githubusercontent.com/48155922/226806037-5af6f5e6-eb74-4527-83eb-7f568229eb93.png)
+
+Abilities are fully exposed to blueprints, the system can easily be expanded or modified. To give an idea of what can be done with this system, there is an ability for each native input of this character. Each Ability has been created using blueprints and custom C++ functions.
+
+![Example Drop](https://user-images.githubusercontent.com/48155922/226807126-876e0920-ae6a-43e6-9cdf-1692b1e865dc.png)
+ 
+**Default Attribute Effect** is a [Gameplay Effects](https://docs.unrealengine.com/5.1/en-US/gameplay-attributes-and-gameplay-effects-for-the-gameplay-ability-system-in-unreal-engine/) applied to the character when it spawns.
