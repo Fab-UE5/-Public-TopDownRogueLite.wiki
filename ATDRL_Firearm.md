@@ -31,6 +31,6 @@ The main functionality of this class is spawning instances derived from the ATDR
 * **Ammunition**: Ammunition contained in the inventory [runtime]. Limited by "Max Ammo" (Firearm Static Data).
 * **Magazine Ammunition**: Ammunition contained in the firearm's magazine [runtime]. Limited by "Magazine Size" (Firearm Static Data).
 
-These variables are shown in the default HUD example
+These variables are shown in the default HUD example:
 
 ![image](https://user-images.githubusercontent.com/48155922/227050382-5bea7ea2-99ca-47b2-8dde-8faadd89555e.png)
