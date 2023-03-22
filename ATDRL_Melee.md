@@ -25,7 +25,7 @@ The Melee Static Data Structure contains all the important information about the
 ![image](https://user-images.githubusercontent.com/48155922/226878013-11688a81-3e24-4ebb-8cad-d2bb2c01fd0b.png)
 
 # Damage Bodies
-These are Shape components used for melee attack tracing. You'll need to register them on to be effective!
+These are Shape components used for melee attack tracing. You'll need to register them to be effective!
 
 ![image](https://user-images.githubusercontent.com/48155922/226883251-218bba0b-a2c2-40a4-b2a2-f52e04dd007d.png)
 
