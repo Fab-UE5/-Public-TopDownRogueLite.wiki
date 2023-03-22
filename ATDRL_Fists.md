@@ -8,6 +8,7 @@ It has 2 collision components, one for each hand.
 
 ![image](https://user-images.githubusercontent.com/48155922/226885571-858bcde8-b3ce-448c-b0cc-a1b8d04d1c89.png)
 
+Each component has a Component Tag with the bone name of each hand.
 
 ![image](https://user-images.githubusercontent.com/48155922/226886760-30ef8e0a-3227-435d-9f69-e4d6ce2111fb.png)
 
