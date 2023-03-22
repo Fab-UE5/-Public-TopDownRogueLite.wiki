@@ -2,4 +2,4 @@ Parent: [ATDRL_Item](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/A
 
 ***
 
-Empty class used to identify weapons.
+Currently, an empty class used to identify weapons.
