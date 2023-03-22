@@ -1,4 +1,7 @@
 Parent: [UActorComponent](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Engine/Components/UActorComponent/)
+
+***
+
 This component will handle the sight visualization for the character.
 The system will trace the space in front of the character. With the resulting hit collisions, a series of triangles are drawn on a runtime texture. This texture is then used in the [Global PostProcess](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/ATDRL_Character#postprocess) material.
 
