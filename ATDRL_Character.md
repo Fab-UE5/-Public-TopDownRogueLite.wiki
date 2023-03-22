@@ -1,5 +1,7 @@
 Parent: [ACharacter](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Engine/GameFramework/ACharacter/)
 
+***
+
 The main character class!
 You can use it for both AI and Players, this allow a very wide rage of game mechanics involving possessing characters.
 
