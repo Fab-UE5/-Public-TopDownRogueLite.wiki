@@ -46,3 +46,4 @@ The **"Default Damage Knockback"** is a stun effect the character will apply whe
 ![image](https://user-images.githubusercontent.com/48155922/226817122-5891e249-6297-4679-91ae-ebbdf39dba25.png)
 
 **Default Knockback Montages** is a list of montages to randomly use, this will override "StunAnimationLoop"
+
