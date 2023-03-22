@@ -55,4 +55,6 @@ By default, in this template the Primary Action will trigger the main melee atta
 
 ## TraceFilter
 
+ When multiple bodies are traced, but you want to filter them based on the animation playing ([ATDRL_Fists](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/ATDRL_Fists) is an example)
+
 [UTDRL_AUData_MeleeTraceFilter](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/UTDRL_AUData_MeleeTraceFilter)
