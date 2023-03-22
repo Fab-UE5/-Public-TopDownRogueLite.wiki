@@ -12,3 +12,14 @@ The main functionality of this class is spawning instances derived from the ATDR
 
 ![image](https://user-images.githubusercontent.com/48155922/227043661-d8eba1aa-69d7-4452-acfb-61e584bce478.png)
 
+* **AnimMontages**: AnimMontages to play for different actions (Primary, Secondary and Reload)
+* **Projectile Class**: Projectile class to spawn (must derive from ATDRL_ProjectileBase)
+* **Fire Rate**: Fire rate of this weapon. Fire rate means bullets/time, therefore increasing this value will slow down the weapon
+* **Fire Delay**: Time to wait before spawning the bullet, after pulling the trigger
+* **Burst**: Number of projectile sequentially spawned when fire. Can't be stopped, unless the magazine is empty. Set its value to 1 is the equivalent to a semi-auto weapon. Set its value to 0 is the equivalent to a full-auto weapon.
+* **Max Ammo**: Max amount of ammo in the "bag"
+* **Magazine Size**: Max amount of ammo in the magazine
+* **Reload Time**: Time needed to reload this weapon
+* **Loudness**: 
+* **Noise Tag**:
+* **Ammo Tag**: 
