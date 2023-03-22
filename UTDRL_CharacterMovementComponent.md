@@ -1,5 +1,5 @@
 ## Movements
-The native movement component for this character is UTDRL_CharacterMovementComponent with two main new features:
+This is the native movement component for [ATDRL_Character](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/ATDRL_Character) with two main new features:
 An alternative walking speed and a dash action.
 
 ![image](https://user-images.githubusercontent.com/48155922/226810698-1d31b01b-bdbc-4e22-a1b7-6fd9dfb91e22.png)
