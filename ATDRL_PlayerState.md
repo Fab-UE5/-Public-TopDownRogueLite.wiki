@@ -5,4 +5,4 @@ The player state is responsible for the correct replication of the cosmetic syst
 
 Uses the [SkeletalMeshMerge](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Engine/FSkeletalMeshMerge/) class to merge multiple skeletal meshes together.
 
-[Note] This feature doesn’t support Morph Targets nor Clothing Simulation for now.
+[Note] _This feature doesn’t support Morph Targets nor Clothing Simulation for now_.
