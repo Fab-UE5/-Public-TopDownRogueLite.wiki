@@ -11,3 +11,9 @@ All of which are exposed to blueprints:
 This is a NativeBlueprintEvent fired each time the controller character overlaps a PlayersSpawnArea (usually used as checkpoints)
 
 ![image](https://user-images.githubusercontent.com/48155922/226853599-2cbde48a-889e-4b46-bfa1-ebe7f482aae0.png)
+
+## Unloaded Cosmetic Parameter
+
+Default cosmetic parameter to use. [Under development]
+
+![image](https://user-images.githubusercontent.com/48155922/226854345-14e380fe-2aa1-462b-bb84-6af887dfac10.png)
