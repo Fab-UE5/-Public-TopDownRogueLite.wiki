@@ -2,6 +2,9 @@ Base class for any Item.
 
 # Static Data Structure
 
+![image](https://user-images.githubusercontent.com/48155922/226868336-bf753760-86f9-4937-beb3-e28d0cce61f6.png)
+
+
 # Native Blueprint Events
 
 ## Interactions
