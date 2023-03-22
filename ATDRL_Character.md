@@ -66,3 +66,5 @@ When controlled by a player, the character will trace visibility between the cam
 **Trace Channels**: List of channels to trace for occlusion
 
 **PostProcess Avoid**: List of classes to avoid when deciding if the system should enable the PostProcess outliner.
+
+![image](https://user-images.githubusercontent.com/48155922/226828788-ee0d3f60-0bb8-4814-afaf-1e9df61064b7.png)
