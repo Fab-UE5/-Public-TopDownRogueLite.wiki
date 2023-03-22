@@ -22,3 +22,5 @@ The following is a structure parameter used to control the component.
 * **Test Radius Around Owner**: Area to trace around the actor (any direction, used for proximity)
 * **Hide Classes**: List of classes to hide and show on sight
 * **Trace for Actors Channels**: Channels to trace when the system is looking for hidden classes in the sight cone
+
+![image](https://user-images.githubusercontent.com/48155922/226851890-df78f920-0c9a-4884-aa20-993cff4065d1.png)
