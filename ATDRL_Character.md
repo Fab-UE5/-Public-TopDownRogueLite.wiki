@@ -70,6 +70,7 @@ When controlled by a player, the character will trace visibility between the cam
 ![image](https://user-images.githubusercontent.com/48155922/226828788-ee0d3f60-0bb8-4814-afaf-1e9df61064b7.png)
 
 ## PostProcess
+The global PostProcess is customizable but in order to work properly, it should follow the example model contained in the plugin folder:
 
 ![image](https://user-images.githubusercontent.com/48155922/226829026-b61ed0c0-756f-4163-a86e-bb2f65adbc6d.png)
 
@@ -78,3 +79,9 @@ PostProcess for:
 * Sight Mask
 
 ![image](https://user-images.githubusercontent.com/48155922/226829447-d8b21f60-1a72-4a7c-9ae8-e56cf64c6aa0.png)
+
+## Health
+Currently, the only variable related to the health is the MaxHealt float value. Il will determinate the max health a character can have.
+Used to set the Current Health on spawn and place a limit when the character gets healed.
+
+![image](https://user-images.githubusercontent.com/48155922/226830099-f048b643-86b5-4f1e-bffa-1d776ffa5455.png)
