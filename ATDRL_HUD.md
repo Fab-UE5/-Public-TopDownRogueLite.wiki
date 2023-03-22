@@ -21,3 +21,6 @@ Fires when one or multiple inventory entries are modified and will refresh each 
 Fires when a firearm changes its ammo count (ie. when it fires or reloads)
 
 ![image](https://user-images.githubusercontent.com/48155922/226859031-3c6a9862-56ce-43fe-8a74-4f861b3d6579.png)
+
+## Widget Blueprints
+There is no restriction on Widget classes, you can build your own starting from examples contained in the plugin, or adapt existing ones.
