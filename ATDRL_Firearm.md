@@ -23,3 +23,10 @@ The main functionality of this class is spawning instances derived from the ATDR
 * **Loudness**: Noise loudness when firing (but not hitting, check the projectile class for that)
 * **Noise Tag**: Noise tag when attacking (used for AI perception)
 * **Ammo Tag**: Tag used to pair ammo pickup (see ATDRL_Ammo)
+
+## Runtime variables
+
+![image](https://user-images.githubusercontent.com/48155922/227049591-b633d402-1e9e-41be-a5d9-e7c7e85ab67d.png)
+
+* **Ammunition**: Ammunition contained in the inventory [runtime]. Limited by "Max Ammo" (Firearm Static Data).
+* **Magazine Ammunition**: Ammunition contained in the firearm's magazine [runtime]. Limited by "Magazine Size" (Firearm Static Data).
