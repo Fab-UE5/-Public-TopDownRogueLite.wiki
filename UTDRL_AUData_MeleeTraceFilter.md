@@ -1,1 +1,10 @@
-Parent: [UAssetUserData](https://docs.unrealengine.com/5.0/en-US/API/Runtime/Engine/Engine/UAssetUserData/)
+Parent: [UAssetUserData](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Engine/Engine/UAssetUserData/)
+
+***
+
+# Melee Trace Filtering
+
+This class is used to filter the [Damage Bodies](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/ATDRL_Melee#damage-bodies) when tracing a melee weapon for damage. 
+
+![image](https://user-images.githubusercontent.com/48155922/227051645-bc1acf0a-05c7-4e5e-9777-e8f18422872c.png)
+
