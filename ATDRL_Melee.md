@@ -52,3 +52,7 @@ All the logics for the melee attack system are handle through C++ scripting, so 
 By default, in this template the Primary Action will trigger the main melee attack, while the Secondary and R actions are free and can be used to introduce new mechanics.
 
 ![image](https://user-images.githubusercontent.com/48155922/227026628-e7c08ef4-62d8-48a9-acfb-6dd65e9606aa.png)
+
+## TraceFilter
+
+[UTDRL_AUData_MeleeTraceFilter](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/UTDRL_AUData_MeleeTraceFilter)
