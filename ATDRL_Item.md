@@ -1,6 +1,10 @@
 Base class for any Item.
 
-## Native Blueprint Events (Interactions)
+# Static Data Structure
+
+# Native Blueprint Events
+
+## Interactions
 These events are fired when a character interacts with an item
 
 ### Picked Up
@@ -23,7 +27,7 @@ When the item is unequipped or holstered
 
 ![image](https://user-images.githubusercontent.com/48155922/226866027-30620690-ff4d-47e4-bd39-9666a6cdfe24.png)
 
-## Native Blueprint Events (Actions)
+## Actions
 These are the main 3 input action for any item.
 
 ### Primary Action
