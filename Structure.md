@@ -1,11 +1,11 @@
 ## Character
-ATDRL_Character
-UTDRL_CharacterMovementComponent
+* ATDRL_Character
+* UTDRL_CharacterMovementComponent
 
 ## Player
-UTDRL_LineOfSightComponent
-ATDRL_PlayerController
-ATDRL_PlayerState
+* UTDRL_LineOfSightComponent
+* ATDRL_PlayerController
+* ATDRL_PlayerState
 
 ## HUD
 ATDRL_HUD
