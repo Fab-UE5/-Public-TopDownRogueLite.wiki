@@ -1,3 +1,4 @@
+Parent: [AHUD](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Engine/GameFramework/AHUD/)
 This class is used to handle local player's HUD.
 It has 5 fundamental Native Blueprint Events
 
