@@ -1,0 +1,1 @@
+Parent: [UAssetUserData](https://docs.unrealengine.com/5.0/en-US/API/Runtime/Engine/Engine/UAssetUserData/)
