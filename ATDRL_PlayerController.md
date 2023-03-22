@@ -1,3 +1,7 @@
+Parent: [APlayerController](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Engine/GameFramework/APlayerController/)
+
+***
+
 ## Inputs
 This is the default Player Controller class for this template. Its main function is handling the player's inputs.
 
