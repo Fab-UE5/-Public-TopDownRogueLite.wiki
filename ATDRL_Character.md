@@ -56,8 +56,13 @@ When controlled by a player, the character will trace visibility between the cam
 ![image](https://user-images.githubusercontent.com/48155922/226820378-9fa86297-d1de-432f-93ac-2e6f2657d4d1.png)
 
 **Use Camera Occlusion Trace**: Should enable the system?
+
 **Use Camera Occlusion PostProcess**: Should use the PostProcess outliner?
+
 **Start Forward Offset**: Forward offset from the camera when start tracing for occlusion
+
 **Size Factor**: Size factor of the occlusion box (width and height)
+
 **Trace Channels**: List of channels to trace for occlusion
+
 **PostProcess Avoid**: List of classes to avoid when deciding if the system should enable the PostProcess outliner.
