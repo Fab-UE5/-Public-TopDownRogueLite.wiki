@@ -29,6 +29,8 @@ These are Shape components used for melee attack tracing. You'll need to registe
 
 ![image](https://user-images.githubusercontent.com/48155922/226883251-218bba0b-a2c2-40a4-b2a2-f52e04dd007d.png)
 
+Supported shapes are:
+
 * Box
 * Sphere
 * Capsule
