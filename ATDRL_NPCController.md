@@ -11,6 +11,8 @@ This is the main controller class for AIs, it has a simple setup and it can inte
 
 ![image](https://user-images.githubusercontent.com/48155922/227059613-fcb3894f-c0bc-4457-8534-14208dba35ec.png)
 
+![image](https://user-images.githubusercontent.com/48155922/227060696-aad78e8b-0946-4967-95fe-d470aaff8f06.png)
+
 `MobilityState is a uint8 variable used to identify the AI mobility state, you can use any custom Enum`
 
 ![image](https://user-images.githubusercontent.com/48155922/227059756-1f4c8821-2084-4ecf-bd56-da625f090206.png)
