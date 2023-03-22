@@ -1,3 +1,7 @@
+Parent: [UUserWidget](https://docs.unrealengine.com/5.1/en-US/API/Runtime/UMG/Blueprint/UUserWidget/)
+
+***
+
 This class is derived from UUserWidget and it only adds a pointer property to the HUD actor in use.
 The "HUDReference" is [Exposed on Spawn](https://forums.unrealengine.com/t/what-does-exposed-for-spawn-used-for/418585)
 
