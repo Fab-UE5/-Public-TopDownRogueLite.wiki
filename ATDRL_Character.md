@@ -26,6 +26,8 @@ This character natively integrates the [Gameplay Ability System](https://docs.un
 Abilities are fully exposed to blueprints, the system can easily be expanded or modified. To give an idea of what can be done with this system, there is an ability for each native input of this character. Each Ability has been created using blueprints and custom C++ functions.
 
 ![Example Drop](https://user-images.githubusercontent.com/48155922/226807126-876e0920-ae6a-43e6-9cdf-1692b1e865dc.png)
+
+![image](https://user-images.githubusercontent.com/48155922/226818635-61236df6-1e8c-40b9-98e8-f4d8af338efd.png)
  
 **Default Attribute Effect** is a [Gameplay Effects](https://docs.unrealengine.com/5.1/en-US/gameplay-attributes-and-gameplay-effects-for-the-gameplay-ability-system-in-unreal-engine/) applied to the character when it spawns. (C++ is required for _Gameplay Attributes_, for this reason it's not used as core system).
 
