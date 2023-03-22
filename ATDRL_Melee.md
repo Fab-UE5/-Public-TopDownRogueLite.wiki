@@ -8,3 +8,15 @@ The Melee Static Data Structure contains all the important information about the
 
 ![image](https://user-images.githubusercontent.com/48155922/226874830-16cc0da3-07a7-42b7-b047-aaa130fcbfa0.png)
 
+* **AnimMontages**: AnimMontage to play, based on the character's movement direction. If there are multiple entries for the same direction, one will be selected randomly.
+* **Damage**: Base damage to apply when hit
+* **Delay**: Time to wait before start tracing after the animation started playing
+* **TimeWindow**: Attack duration (will modify the animation play rate to fit this value + delay)
+* **Countdown**: Time to wait before another melee attack can be performed
+* **Loudness**: Noise loudness when attacking (but not hitting)
+* **Hit Loudness**: Noise loudness when the attack hit something
+* **Noise Tag**: Noise tag when attacking (used for AI perception)
+* **Hit Noise Tag**: Noise tag when the attack hit something (used for AI perception)
+* **Damage Type**: Damage Type to apply
+* **Hit VFXs**: Hit Effects data table to use for this melee weapon when hit something. The list is based on [Physical Materials](https://docs.unrealengine.com/5.1/en-US/physical-materials-in-unreal-engine/#:~:text=Physical%20Materials%20are%20used%20to,applied%20to%20all%20physics%20objects.) and it's fully customizable.
+* **Use Tag Filter**: 
