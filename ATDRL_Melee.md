@@ -20,3 +20,5 @@ The Melee Static Data Structure contains all the important information about the
 * **Damage Type**: Damage Type to apply
 * **Hit VFXs**: Hit Effects data table to use for this melee weapon when hit something. The list is based on [Physical Materials](https://docs.unrealengine.com/5.1/en-US/physical-materials-in-unreal-engine/#:~:text=Physical%20Materials%20are%20used%20to,applied%20to%20all%20physics%20objects.) and it's fully customizable.
 * **Use Tag Filter**: it's used to filter trace bodies when melee weapon involves multiple bodies attached to different limbs of the character mesh. For example, when attacking with "Fists" you'd want to filter which hand is used for that particular attack. This allow that kind of filtering.
+
+![image](https://user-images.githubusercontent.com/48155922/226878013-11688a81-3e24-4ebb-8cad-d2bb2c01fd0b.png)
