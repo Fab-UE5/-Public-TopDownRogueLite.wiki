@@ -51,6 +51,13 @@ The **"Default Damage Knockback"** is a stun effect the character will apply whe
 
 ## Trace Occlusion
 
-When controlled by a player, the character will trace visibility between the camera and the character. When colliding with a visual component affected by a UTDRL_CameraOcclusionComponent.
+When controlled by a player, the character will trace visibility between the camera and the character. When colliding with a visual component (ie. static mesh) affected by a UTDRL_CameraOcclusionComponent, the visual component will be hidden. When the component traced is not affected by such component, a post process outliner can be used to keep track of the character's silhouette.
 
-![image](https://user-images.githubusercontent.com/48155922/226819113-8131b13d-27b9-4ac7-86f6-c9a6d7cfc6e5.png)
+![image](https://user-images.githubusercontent.com/48155922/226820378-9fa86297-d1de-432f-93ac-2e6f2657d4d1.png)
+
+**Use Camera Occlusion Trace**: Should enable the system?
+**Use Camera Occlusion PostProcess**: Should use the PostProcess outliner?
+**Start Forward Offset**: Forward offset from the camera when start tracing for occlusion
+**Size Factor**: Size factor of the occlusion box (width and height)
+**Trace Channels**: List of channels to trace for occlusion
+**PostProcess Avoid**: List of classes to avoid when deciding if the system should enable the PostProcess outliner.
