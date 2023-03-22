@@ -1,3 +1,7 @@
+Parent: [APlayerState](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Engine/GameFramework/APlayerState/)
+
+***
+
 ## Cosmetics
 The player state is responsible for the correct replication of the cosmetic system by using the function "SetCosmeticList".
 
