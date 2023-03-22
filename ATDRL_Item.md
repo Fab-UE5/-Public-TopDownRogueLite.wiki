@@ -1,0 +1,39 @@
+Base class for any Item.
+
+## Native Blueprint Events (Interactions)
+These events are fired when a character interacts with an item
+
+### Picked Up
+When the item is being picked up
+
+![image](https://user-images.githubusercontent.com/48155922/226865795-3ada31c6-378b-47f4-8c16-8098f0881036.png)
+
+### Dropped
+When the item is being dropped
+
+![image](https://user-images.githubusercontent.com/48155922/226865908-278cdce5-7189-43ed-b2c4-ad690d4a88e9.png)
+
+### Equipped
+When the item is equipped
+
+![image](https://user-images.githubusercontent.com/48155922/226865960-5d6c7e4b-c81a-432d-8507-a3dbc2804cd4.png)
+
+### Holstered
+When the item is unequipped or holstered
+
+![image](https://user-images.githubusercontent.com/48155922/226866027-30620690-ff4d-47e4-bd39-9666a6cdfe24.png)
+
+## Native Blueprint Events (Actions)
+These are the main 3 input action for any item.
+
+### Primary Action
+The primary action this actor will perform when receive the input
+![image](https://user-images.githubusercontent.com/48155922/226866421-24813676-4cc0-434a-b69c-7abf473712c2.png)
+
+### Secondary Action
+The secondary action this actor will perform when receive the input
+![image](https://user-images.githubusercontent.com/48155922/226866553-7daa942e-4d5b-4c70-af42-7ce75808450c.png)
+
+### RAction
+The third action this actor will perform when receive the input (intended for reloading firearms)
+![image](https://user-images.githubusercontent.com/48155922/226866590-129ca476-75b7-4f02-81d9-9b977b94fa0c.png)
