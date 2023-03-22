@@ -1,3 +1,7 @@
+Parent: [UCharacterMovementComponent](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Engine/GameFramework/UCharacterMovementComponent/)
+
+***
+
 ## Movements
 This is the native movement component for [ATDRL_Character](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/ATDRL_Character) with two main new features:
 An alternative walking speed and a dash action.
