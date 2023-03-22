@@ -43,32 +43,23 @@ Switching from Speed A to Speed B is replicated through flags, therefore it's co
 
 ### Dash Action
 
-**MaxDash**
-The character can perform multiple dashes before waiting for recharge. Each time the character uses a dash, the recharge timer will restart.
+**MaxDash**: The character can perform multiple dashes before waiting for recharge. Each time the character uses a dash, the recharge timer will restart.
 
-**Dash Ground Test Channels**
-When dashing, the system will trace the ground to correctly rotate direction accordingly with the ground slope. This is the list of collision channels to trace.
+**Dash Ground Test Channels**: When dashing, the system will trace the ground to correctly rotate direction accordingly with the ground slope. This is the list of collision channels to trace.
 
-**Dash Speed**
-Movement speed while dashing.
+**Dash Speed**: Movement speed while dashing.
 
-**Dash Acceleration**
-Movement acceleration while dashing.
+**Dash Acceleration**: Movement acceleration while dashing.
 
-**Dash Length**
-How long should dash? (in ms)
+**Dash Length**: How long should dash? (in ms)
 
-**Dash Countown**
-Time needed before dash is recharge.
+**Dash Countown**: Time needed before dash is recharge.
 
-**Dash Force**
-Force to apply to any physics simulated actor in front to the character while dashing.
+**Dash Force**: Force to apply to any physics simulated actor in front to the character while dashing.
 
-**Trace for Actors Push Channels**
-This is the list of collision channels to trace in front of the character while dashing.
+**Trace for Actors Push Channels**: This is the list of collision channels to trace in front of the character while dashing.
 
-**Dash Effects**
-Visual and Sound effects to spawn when dashing.
+**Dash Effects**: Visual and Sound effects to spawn when dashing.
 
 ![image](https://user-images.githubusercontent.com/48155922/226811634-18c26808-4f85-432e-afd9-c30fe4fe3124.png)
 
