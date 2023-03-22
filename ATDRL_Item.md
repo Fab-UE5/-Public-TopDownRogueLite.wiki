@@ -28,12 +28,15 @@ These are the main 3 input action for any item.
 
 ### Primary Action
 The primary action this actor will perform when receive the input
+
 ![image](https://user-images.githubusercontent.com/48155922/226866421-24813676-4cc0-434a-b69c-7abf473712c2.png)
 
 ### Secondary Action
 The secondary action this actor will perform when receive the input
+
 ![image](https://user-images.githubusercontent.com/48155922/226866553-7daa942e-4d5b-4c70-af42-7ce75808450c.png)
 
 ### RAction
 The third action this actor will perform when receive the input (intended for reloading firearms)
+
 ![image](https://user-images.githubusercontent.com/48155922/226866590-129ca476-75b7-4f02-81d9-9b977b94fa0c.png)
