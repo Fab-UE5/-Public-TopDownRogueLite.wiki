@@ -1,9 +1,19 @@
 Base class for any Item.
 
 # Static Data Structure
+The Static Data Structure contains all the important information about the Item itself during the game.
 
 ![image](https://user-images.githubusercontent.com/48155922/226868336-bf753760-86f9-4937-beb3-e28d0cce61f6.png)
 
+* **Name**: Display name for this object
+* **Rarity**: Simple way to classify items
+* **Icon**: Icon used for UI
+* **Socket**: The socket this item will be attached to when equipped
+* **Layer Anim Instance**: The layer animation Intance to link when this item is equipped.
+* **Always Equip on Pickup**: Always equip this actor immediately when picked up, even if no inventory slot is selected
+* **Skeletal Mesh**: When this parameter is set, a Skeletal Mesh component will be used instead of the default Static Mesh on equip
+* **AnimBlueprint**: AnimBlueprint to assign to the item's skeletal mesh component (if any)
+* **GASData**: List of abilities to add/remove when performing certain actions
 
 # Native Blueprint Events
 
