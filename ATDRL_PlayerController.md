@@ -25,3 +25,8 @@ Default cosmetic parameter to use. [Under development]
 ## Runtime Variables
 
 ![image](https://user-images.githubusercontent.com/48155922/227077188-dee0294c-9908-4d7e-8c0f-a764cc3392bb.png)
+
+* **Blocking Under Mouse**: it's true if the trace under mouse performed during the current tick is true valid
+* **Last Valid Hit Under Mouse**: it's the last valid result traced under the mouse
+* **Last Valid Start Tag**: it's the latest tag given by overlapping a spawn [Activation Area](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/ATDRL_PlayersSpawn#activation-area)
+* **PossessedTDRLCharacter**: currently possessed [ATDRL_Character](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/ATDRL_Character)
