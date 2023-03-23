@@ -18,7 +18,7 @@ You can also use blueprints to set one or multiple components.
 
 ## Variables
 
-* **Restore Timer**: time before visibility is restored after the occlusion is no longer happening
+* **Restore Timer**: time needed in order to restore visibility, after the occlusion is no longer happening.
 
 ![image](https://user-images.githubusercontent.com/48155922/227100613-3682e39d-0d8c-4e23-be3a-26308e9dde0b.png)
 
