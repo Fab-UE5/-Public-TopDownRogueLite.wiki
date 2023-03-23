@@ -1,0 +1,14 @@
+Parent: [AActor](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Engine/GameFramework/AActor/)
+
+***
+
+![image](https://user-images.githubusercontent.com/48155922/227075339-851556df-762b-4912-8c6c-668846fcfc6a.png)
+
+* **Player Start Tag**: used to determinate which respawn to use on spawn and respawn.
+
+[Level Start Spawn](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/ATDRL_GameModeBase#level-start-spawn)
+
+* **Spawns Number**: Number of APlayerStat actors to place for this spawn
+* **Initial Grid Size**: Distance between each APlayerStart actor and the others
+
+![image](https://user-images.githubusercontent.com/48155922/227075753-3f207dcc-bd0f-4ddc-a713-28287faf4831.png)
