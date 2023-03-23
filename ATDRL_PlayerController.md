@@ -21,3 +21,7 @@ This is a NativeBlueprintEvent fired each time the controller character overlaps
 Default cosmetic parameter to use. [Under development]
 
 ![image](https://user-images.githubusercontent.com/48155922/226854345-14e380fe-2aa1-462b-bb84-6af887dfac10.png)
+
+## Runtime Variables
+
+![image](https://user-images.githubusercontent.com/48155922/227077188-dee0294c-9908-4d7e-8c0f-a764cc3392bb.png)
