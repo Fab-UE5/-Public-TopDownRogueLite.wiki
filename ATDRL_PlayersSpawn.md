@@ -18,3 +18,4 @@ This is a collision component used for triggering the progressive respawn system
 
 When a character possessed by a [ATDRL_PlayerController](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/ATDRL_PlayerController) overlaps this area, the [Players Spawn Area Overlapping](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/ATDRL_PlayerController#spawn-overlapping) Blueprint Native Event is fired.
 
+The latest overlapped spawn tag is store as Player Controller's [Runtime Variable](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/ATDRL_PlayerController#runtime-variables)
