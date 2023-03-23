@@ -27,15 +27,15 @@ This class is used to place NPCs in the map and trigger their spawn with an [ATr
 
 ![image](https://user-images.githubusercontent.com/48155922/227082627-ff847bed-62e6-4c07-b318-8d9f171de4b6.png)
 
-* **Patrol Target**: 
-* **UseAISplineToolRandomPoints**: 
+* **Patrol Target**: Actor to patrol. Can be any actor in the scene, but [ATDRL_AISplineTool](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/ATDRL_AISplineTool) adds a simple way to manage the patrolling state
+* **UseAISplineToolRandomPoints**: When using [ATDRL_AISplineTool](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/ATDRL_AISplineTool) as patrol target, should this AI pick random points on it (true) or follow its natural order (false)?
 
 ## AI
 
 ![image](https://user-images.githubusercontent.com/48155922/227083050-f40dd05d-2a45-4a5d-a8fd-542bd4200234.png)
 
-* **AIBehavior**: 
-* **AIBlackboard**: 
+* **AIBehavior**: [Behavior Tree](https://docs.unrealengine.com/5.1/en-US/behavior-tree-in-unreal-engine---overview/) to use
+* **AIBlackboard**: [Blackboard](https://docs.unrealengine.com/5.1/en-US/BlueprintAPI/AI/Components/Blackboard/)
 
 ## Stencil
 
