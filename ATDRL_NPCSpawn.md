@@ -19,9 +19,9 @@ This class is used to place NPCs in the map and trigger their spawn with an [ATr
 
 ![image](https://user-images.githubusercontent.com/48155922/227082257-03e655d0-ad60-4144-ba56-3df3831484f2.png)
 
-* **Triggers**: 
-* **Disable Despawn**: 
-* **Despawn Delay**: 
+* **Triggers**: [ATriggerVolume](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Engine/Engine/ATriggerVolume/) used to trigger this NPC's spawn
+* **Disable Despawn**: When the player leaves any of the volumes contained in the Triggers list, a timer will start and at the end of it, the NPC will be despawned, but it will still be able to respawn if the player comes back to its area
+* **Despawn Delay**: Time to wait before despawning the NPC
 
 ## Patrol
 
