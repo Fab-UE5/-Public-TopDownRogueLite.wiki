@@ -35,7 +35,7 @@ This class is used to place NPCs in the map and trigger their spawn with an [ATr
 ![image](https://user-images.githubusercontent.com/48155922/227083050-f40dd05d-2a45-4a5d-a8fd-542bd4200234.png)
 
 * **AIBehavior**: [Behavior Tree](https://docs.unrealengine.com/5.1/en-US/behavior-tree-in-unreal-engine---overview/) to use
-* **AIBlackboard**: [Blackboard](https://docs.unrealengine.com/5.1/en-US/BlueprintAPI/AI/Components/Blackboard/)
+* **AIBlackboard**: [Blackboard](https://docs.unrealengine.com/5.1/en-US/BlueprintAPI/AI/Components/Blackboard/) to use
 
 ## Stencil
 
