@@ -10,7 +10,7 @@ The event is triggered by overlapping the collision area.
 
 ![image](https://user-images.githubusercontent.com/48155922/227098986-a2bf414d-aabc-4e2f-a60b-e4dedf4b6cbe.png)
 
-It has 3 ways to refill the weapons:
+It has 3 ways to refill the equipped weapon:
 
 * **Percentage**: will refill a certain %, based on the Max Ammo the weapon can carry (excluding the magazine)
 * **Exact**: will refill an exact amount of bullets limited to the Max Ammo the weapon can carry
