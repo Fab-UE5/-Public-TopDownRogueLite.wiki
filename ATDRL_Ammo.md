@@ -27,6 +27,9 @@ It has 3 ways to refill the equipped weapon:
 ***
 
 * **AmmoTag**: used to pair the ATDRL_Ammo with any [ATDRL_Firearm](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/ATDRL_Firearm). You won't pickup these ammo unless the weapon matches this tag.
+
+![image](https://user-images.githubusercontent.com/48155922/227099217-d7790193-5258-4465-b9bc-6be00216d086.png)
+
 * **Refill Method**: which method should be used as described above
 * **Refill Percentage**: % to refill
 * **Refill Exact**: exact amount of bullets to refill
