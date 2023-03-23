@@ -1,4 +1,4 @@
-# TopDownRogueLite wiki!
+# Forum discussion
 
 Here you can find all the necessary to start using Top Down Rogue Lite Plugin.
 
