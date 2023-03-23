@@ -10,10 +10,10 @@ This class is used to place NPCs in the map and trigger their spawn with an [ATr
 
 ![image](https://user-images.githubusercontent.com/48155922/227082070-72634b6c-edcc-4b9f-b881-12163c070e85.png)
 
-* **Spawn Class**: 
-* **AIController Class**: 
-* **Spawn Inventory**: 
-* **Spawn in Sight Area**: 
+* **Spawn Class**: [ATDRL_Character](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/ATDRL_Character) class to spawn and possess
+* **AIController Class**: [ATDRL_PlayerController](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/ATDRL_PlayerController) class to spawn
+* **Spawn Inventory**: List of [ATDRL_Item](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/ATDRL_Item) in this character's inventory on spawn
+* **Spawn in Sight Area**: It is spawning in an area where [UTDRL_LineOfSightComponent](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/UTDRL_LineOfSightComponent) is enabled, therefore will spawn invisible and the rest will be handled by the sight component.
 
 ## Triggers
 
