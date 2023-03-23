@@ -12,3 +12,9 @@ Parent: [AActor](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Engine/Game
 * **Initial Grid Size**: Distance between each APlayerStart actor and the others
 
 ![image](https://user-images.githubusercontent.com/48155922/227075753-3f207dcc-bd0f-4ddc-a713-28287faf4831.png)
+
+## Activation Area
+This is a collision component used for triggering the progressive respawn system.
+
+When a character possessed by a [ATDRL_PlayerController](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/ATDRL_PlayerController) overlaps this area, the [Players Spawn Area Overlapping](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/ATDRL_PlayerController#spawn-overlapping) Blueprint Native Event is fired.
+
