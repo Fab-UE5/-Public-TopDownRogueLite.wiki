@@ -10,6 +10,6 @@ This example class is mostly developed using blueprints for demonstrative purpos
 It has two native components:
 
 * **Mesh**: The main visual and collision component
-* **Projectile Movement Component**: Movement component used to simulate ballistics 
+* **Projectile Movement Component**: Movement component used to simulate ballistics ([UProjectileMovementComponent](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Engine/GameFramework/UProjectileMovementComponent/))
 
 ![image](https://user-images.githubusercontent.com/48155922/227108838-ba351d58-2064-4645-a240-3dbc4ebe3042.png)
