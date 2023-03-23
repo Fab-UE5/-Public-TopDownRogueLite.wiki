@@ -51,3 +51,22 @@ This class is used to place NPCs in the map and trigger their spawn with an [ATr
 * **Skeleton**: Skeleton asset to apply after merging (will use index 0 of Meshes list if null)
 * **Physics Asset**: Physics Asset to apply after merging (will use index 0 of Meshes list if null)
 * **Shadow Physics Asset**: Physics Asset for Capsule Shadows to apply after merging (will use index 0 of Meshes list if null)
+
+## Custom Properties
+
+![image](https://user-images.githubusercontent.com/48155922/227084137-541cb88f-63f4-4f3d-b1c4-e95cbd3fa2e8.png)
+
+* **Character Custom Properties**: List of custom properties to apply to the spawned character
+* **Controller Custom Properties**: List of custom properties to apply to the spawned aicontroller
+
+![image](https://user-images.githubusercontent.com/48155922/227084283-3afe0e1a-cd77-4a13-9993-ec9964960904.png)
+
+**Supported types are**: 
+* **bool**
+* **int32**
+* **float**
+* **byte**
+* **name**
+* **string**
+* **vector3D**
+
