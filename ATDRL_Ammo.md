@@ -4,6 +4,12 @@ Parent: [AActor](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Engine/Game
 
 This class will refill the character's weapon with ammo.
 
+The weapon must be equipped in order to be refilled.
+
+The event is triggered by overlapping the collision area.
+
+![image](https://user-images.githubusercontent.com/48155922/227098986-a2bf414d-aabc-4e2f-a60b-e4dedf4b6cbe.png)
+
 It has 3 ways to refill the weapons:
 
 * **Percentage**: will refill a certain %, based on the Max Ammo the weapon can carry (excluding the magazine)
