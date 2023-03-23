@@ -24,7 +24,7 @@ Switching from Speed A to Speed B is replicated through flags, therefore it's co
 
 **Dash Acceleration**: Movement acceleration while dashing.
 
-**Dash Length**: How long should dash? (in ms)
+**Dash Length**: How long should dash? (in sec)
 
 **Dash Countown**: Time needed before dash is recharge.
 
