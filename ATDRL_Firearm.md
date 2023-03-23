@@ -34,3 +34,21 @@ The main functionality of this class is spawning instances derived from the ATDR
 These variables are shown in the default HUD example ([Refresh Ammo Slot](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/ATDRL_HUD#refresh-ammo-slot)):
 
 ![image](https://user-images.githubusercontent.com/48155922/227050382-5bea7ea2-99ca-47b2-8dde-8faadd89555e.png)
+
+## Primary Action
+
+By default, in this template the Primary Action will trigger the main fire cycle, depending on the firearm's setting (Full auto, Semi auto or Burst).
+
+![image](https://user-images.githubusercontent.com/48155922/227095504-319185e4-dabf-429e-86d6-443350c475f9.png)
+
+## Secondary Action
+
+By default, in this template the Secondary Action will trigger the main melee attack.
+
+![image](https://user-images.githubusercontent.com/48155922/227095557-d501d7e2-665e-4647-a102-33c18699da9b.png)
+
+## RAction
+
+By default, in this template the R Action will trigger the reload event.
+
+![image](https://user-images.githubusercontent.com/48155922/227095622-bad765c9-97f1-4325-8488-e6fc17aaaacc.png)
