@@ -1,3 +1,7 @@
+Parent: [UBlueprintFunctionLibrary](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Engine/Kismet/UBlueprintFunctionLibrary/)
+
+***
+
 ## Gameplay
 
 ![image](https://user-images.githubusercontent.com/48155922/227101099-8ba99640-05c0-4293-9a01-ceb739320f9f.png)
