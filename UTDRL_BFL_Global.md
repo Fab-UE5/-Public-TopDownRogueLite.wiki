@@ -6,11 +6,11 @@ Parent: [UBlueprintFunctionLibrary](https://docs.unrealengine.com/4.27/en-US/API
 
 ![image](https://user-images.githubusercontent.com/48155922/227101099-8ba99640-05c0-4293-9a01-ceb739320f9f.png)
 
-* **Get All Player Spawn**: 
-* **Get Game Mode (TDRL)**: 
-* **Get Game State (TDRL)**: 
-* **Get Player Character (TDRL)**: 
-* **Is Valid Stun**: 
+* **Get All Player Spawn**: Returns all the [ATDRL_PlayersSpawn](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/ATDRL_PlayersSpawn) in the current game
+* **Get Game Mode (TDRL)**: Returns the [ATDRL_GameModeBase](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/ATDRL_GameModeBase)
+* **Get Game State (TDRL)**: Returns the [ATDRL_GameStateBase](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/ATDRL_GameStateBase)
+* **Get Player Character (TDRL)**: Returns the local player [ATDRL_Character](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/ATDRL_Character)
+* **Is Valid Stun**: Returns true if a given [Stun Parameter](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/ATDRL_Character#stun) is valid and can be applied
 
 ## HUD
 
