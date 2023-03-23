@@ -19,5 +19,5 @@ Physically simulated (and replicated) doors. They’re optimized and won’t sim
 
 ## Functions
 
-![image](https://user-images.githubusercontent.com/48155922/227092484-1990bbd0-752c-4754-8afe-6209c4b04ab7.png)
+![image](https://user-images.githubusercontent.com/48155922/227094677-5a0d83d1-4ad2-41db-bd5a-462be320019d.png)
 
