@@ -92,7 +92,7 @@ PostProcess for:
 ![image](https://user-images.githubusercontent.com/48155922/226829447-d8b21f60-1a72-4a7c-9ae8-e56cf64c6aa0.png)
 
 ## Health
-Currently, the only variable related to the health is the MaxHealt float value. Il will determinate the max health a character can have.
+Currently, the only variable related to the health is the MaxHealth float value. Il will determinate the max health a character can have.
 Used to set the Current Health on spawn and place a limit when the character gets healed.
 
 ![image](https://user-images.githubusercontent.com/48155922/226830099-f048b643-86b5-4f1e-bffa-1d776ffa5455.png)
