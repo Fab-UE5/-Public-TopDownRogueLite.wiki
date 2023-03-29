@@ -14,7 +14,7 @@ The main inventory is expressed as the action bar. Each item stored in this inve
 
 Inventory slots can be set and modified, the max amount is 256 since the variable is [uint8](https://docs.unrealengine.com/5.1/en-US/ProgrammingAndScripting/GameplayArchitecture/Properties/).
 
-**Default Weapon Class** is the Main Weapon for a given character. By default the main weapon for this project is “**Fists**”, but you might want something different like in _Fortnite_, where the equivalent would be the [Pickaxe](https://fortnite.fandom.com/wiki/Harvesting_Tools). This weapon can’t be dropped and will disappear with the character after death.
+**Default Weapon Class** is the Main Weapon for a given character. By default the main weapon for this project is “**Fists**”, but you might want something different like in other notorious games, where the equivalent would be the [Harvesting_Tools](https://fortnite.fandom.com/wiki/Harvesting_Tools). This weapon can’t be dropped and will disappear with the character after death.
 
 **Item Trace Radius** will determinate the area around the target for a pickup interaction.
 
