@@ -70,3 +70,12 @@ This class is used to place NPCs in the map and trigger their spawn with an [ATr
 * **string**
 * **vector3D**
 
+## Native Blueprint Events
+
+![image](https://user-images.githubusercontent.com/48155922/228846141-5ed3f2cd-db85-448e-a07c-a5cb19869d18.png)
+
+**NPCSpawned**: Fires when the NPC is spawned.
+
+**NPCDespawned**: Fires when the NPC is despawned but not dead.
+
+**NPCDied**: Fires when the NPC dies.
