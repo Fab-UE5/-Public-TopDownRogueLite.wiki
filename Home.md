@@ -6,6 +6,12 @@ Here you can find all the necessary to start using Top Down Rogue Lite Plugin.
 
 `Target audience`: Small/Medium team, even talented solo developers.
 
+# Bugs
+
+![Icon_Bug_01](https://user-images.githubusercontent.com/48155922/229072505-3684499b-0dbf-4d4b-a654-753979213d7a.png)
+
+[Known Issues](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/0.-Known-issues-and-how-to-solve-them)
+
 # Forum discussion
 
 ![image](https://user-images.githubusercontent.com/48155922/227110262-94489314-6875-46b9-a678-62396116603b.png)
