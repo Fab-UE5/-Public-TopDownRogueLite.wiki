@@ -5,7 +5,7 @@ The projectile will trace each Tick and the trace distance is determined by the 
 
 ![image](https://user-images.githubusercontent.com/48155922/229904962-86bf6a53-466a-439f-964d-46b415ff730b.png)
 
-Mathematically, if your projectile is travelling 1m/s (1mm/ms) and your frame time is 8.33 (120fps) then you'll need to multiply the speed by the time past:
+Mathematically, if your projectile is travelling 1m/s (1mm/ms) and your frame time is 8.33ms (120fps) then you'll need to multiply the speed by the time past:
 
 `1 mm/ms * 8.33m̶s = 8.33mm `
 
