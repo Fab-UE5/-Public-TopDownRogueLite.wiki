@@ -1,7 +1,7 @@
 Parent: [ATDRL_ProjectileBase](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/ATDRL_ProjectileBase)
 
 ***
-The projectile will trace each Tick and the trace distance is determined by the time passed between two ticks. You modify the actor's tick directly if you need to save performance, otherwise the only thing you'll need to tweak is the projectile speed!
+The projectile will trace each Tick and the distance traced is determined by the time passed between two ticks. You modify the actor's tick directly if you need to save performance, otherwise the only thing you'll need to tweak is the projectile speed!
 
 ![image](https://user-images.githubusercontent.com/48155922/229904962-86bf6a53-466a-439f-964d-46b415ff730b.png)
 
