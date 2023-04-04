@@ -20,6 +20,27 @@ Here you can find all the necessary to start using Top Down Rogue Lite Plugin.
 
 Initial Config file needed for GAS: [DefaultGameplayTags.ini](https://github.com/Klian326/-Public-TopDownRogueLite/releases/tag/GAS_Tags)
 
+# C++ Projects
+
+
+`Add this to YourProject.Build.cs : `
+
+		PrivateIncludePaths.AddRange(
+		new string[] {
+			"../Plugins/TopDownRogueLite",
+
+			"../Plugins/TopDownRogueLite/Source/TopDownRogueLite/Public",
+			"../Plugins/TopDownRogueLite/Source/TopDownRogueLite/Public/Types",
+			"../Plugins/TopDownRogueLite/Source/TopDownRogueLite/Public/HUD",
+			"../Plugins/TopDownRogueLite/Source/TopDownRogueLite/Public/Player",
+			"../Plugins/TopDownRogueLite/Source/TopDownRogueLite/Public/Items",
+			"../Plugins/TopDownRogueLite/Source/TopDownRogueLite/Public/Projectile",
+			"../Plugins/TopDownRogueLite/Source/TopDownRogueLite/Public/AI",
+			"../Plugins/TopDownRogueLite/Source/TopDownRogueLite/Public/Nodes",
+			"../Plugins/TopDownRogueLite/Source/TopDownRogueLite/Public/GAS",
+			"../Plugins/TopDownRogueLite/Source/TopDownRogueLite/Public/Gameplay",
+		});	
+
 ***
 
 # Class
