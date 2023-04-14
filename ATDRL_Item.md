@@ -61,3 +61,13 @@ The secondary action this actor will perform when receive the input
 The third action this actor will perform when receive the input (intended for reloading firearms)
 
 ![image](https://user-images.githubusercontent.com/48155922/226866590-129ca476-75b7-4f02-81d9-9b977b94fa0c.png)
+
+# Delegates
+
+![image](https://user-images.githubusercontent.com/48155922/230188219-df35201d-f0a3-4c7d-a8c4-10096e8c65d5.png)
+
+- OnInteract
+- OnPickup
+- OnDrop
+- OnEquip
+- OnHolster
