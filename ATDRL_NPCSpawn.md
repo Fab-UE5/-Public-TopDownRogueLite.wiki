@@ -23,6 +23,11 @@ This class is used to place NPCs in the map and trigger their spawn with an [ATr
 * **Disable Despawn**: When the player leaves any of the volumes contained in the Triggers list, a timer will start and at the end of it, the NPC will be despawned, but it will still be able to respawn if the player comes back to its area
 * **Despawn Delay**: Time to wait before despawning the NPC
 
+### ATDRL_NPCSpawn selection buttons
+Group and manage ATDRL_NPCSpawn thanks to these selector buttons.
+
+![image](https://user-images.githubusercontent.com/48155922/228812806-ec6e99ec-0ec4-440b-9916-339c0dd5d165.png)
+
 ## Patrol
 
 ![image](https://user-images.githubusercontent.com/48155922/227082627-ff847bed-62e6-4c07-b318-8d9f171de4b6.png)
@@ -79,3 +84,9 @@ This class is used to place NPCs in the map and trigger their spawn with an [ATr
 **NPCDespawned**: Fires when the NPC is despawned but not dead.
 
 **NPCDied**: Fires when the NPC dies.
+
+## ATDRL_NPCSpawn restore function
+
+You can script your game to restore spawn points when their characters have been killed with a simple blueprint node.
+
+![image](https://user-images.githubusercontent.com/48155922/228849142-ebdcedca-0c62-4519-84fa-314edee8cb18.png)
