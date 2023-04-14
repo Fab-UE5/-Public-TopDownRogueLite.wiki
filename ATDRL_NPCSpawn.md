@@ -85,7 +85,7 @@ Group and manage ATDRL_NPCSpawn thanks to these selector buttons.
 
 **NPCDied**: Fires when the NPC dies.
 
-## ATDRL_NPCSpawn restore function
+## Restore function
 
 You can script your game to restore spawn points when their characters have been killed with a simple blueprint node.
 
