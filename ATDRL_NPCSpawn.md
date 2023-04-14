@@ -6,8 +6,6 @@ This class is used to place NPCs in the map and trigger their spawn with an [ATr
 
 # Variables
 
-## NPCSpawn
-
 ![image](https://user-images.githubusercontent.com/48155922/227082070-72634b6c-edcc-4b9f-b881-12163c070e85.png)
 
 * **Spawn Class**: [ATDRL_Character](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/ATDRL_Character) class to spawn and possess
