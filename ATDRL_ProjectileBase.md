@@ -16,3 +16,6 @@ This is the base class for any projectile used by [ATDRL_Firearm](https://github
 * **Hit Noise Tag**: Noise tag for AIPerception management
 * **Damage Type**: Damage type to apply
 * **Hit VFXs**: Hit VFXs list to use on Hit
+
+### Projectile sound effect and Muzzle VFX
+![image](https://user-images.githubusercontent.com/48155922/230240248-bfb97f30-56f3-4c7b-94b6-d7235b0d653a.png)
