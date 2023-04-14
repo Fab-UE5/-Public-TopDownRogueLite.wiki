@@ -64,7 +64,7 @@ Group and manage ATDRL_NPCSpawn thanks to these selector buttons.
 
 ![image](https://user-images.githubusercontent.com/48155922/227084283-3afe0e1a-cd77-4a13-9993-ec9964960904.png)
 
-**Supported types are**: 
+## Supported types 
 * **bool**
 * **int32**
 * **float**
