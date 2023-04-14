@@ -2,7 +2,7 @@ Parent: [AActor](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Engine/Game
 
 ***
 
-This class is used to place NPCs in the map and trigger their spawn with an [ATriggerVolume](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Engine/Engine/ATriggerVolume/).
+This class is used to place NPCs in the map and trigger their spawn with an [ATriggerVolume](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Engine/Engine/ATriggerVolume/) or [ATDRL_SpawnVolume](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/ATDRL_SpawnVolume).
 
 # Variables
 
