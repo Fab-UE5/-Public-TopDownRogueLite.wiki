@@ -19,10 +19,24 @@ The Static Data Structure contains all the important information about the Item 
 * **AnimBlueprint**: AnimBlueprint to assign to the item's skeletal mesh component (if any)
 * **GASData**: List of abilities to add/remove when performing certain actions
 
+# Static Item
+
+You can set a ATDRL_Item as Static Item.
+
+![image](https://user-images.githubusercontent.com/48155922/232169449-e9f8e909-9ad6-4a74-a2dc-8f36d2fc367a.png)
+
+When an Item is set to Static it can't be picked up, it will fire the "Interacted" event instead! This is mainly intended for switches and static interactables!
+
+![image](https://user-images.githubusercontent.com/48155922/230206959-175d9386-7dab-459a-9912-c90e30fe9e8b.png)
+
 # Native Blueprint Events
 
-## Interactions
 These events are fired when a character interacts with an item
+
+### Interacted
+When the item is a Static Item and it's being interacted
+
+![image](https://user-images.githubusercontent.com/48155922/232169400-b53f287c-8c50-45ae-948e-41ad1db997a0.png)
 
 ### Picked Up
 When the item is being picked up
@@ -44,7 +58,7 @@ When the item is unequipped or holstered
 
 ![image](https://user-images.githubusercontent.com/48155922/226866027-30620690-ff4d-47e4-bd39-9666a6cdfe24.png)
 
-## Actions
+# Actions
 These are the main 3 input action for any item.
 
 ### Primary Action
