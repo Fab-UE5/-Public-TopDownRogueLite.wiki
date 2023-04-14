@@ -13,7 +13,7 @@ This class is used to place NPCs in the map and trigger their spawn with an [ATr
 * **Spawn Inventory**: List of [ATDRL_Item](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/ATDRL_Item) in this character's inventory on spawn
 * **Spawn in Sight Area**: It is spawning in an area where [UTDRL_LineOfSightComponent](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/UTDRL_LineOfSightComponent) is enabled, therefore will spawn invisible and the rest will be handled by the sight component.
 
-## Triggers
+# Triggers
 
 ![image](https://user-images.githubusercontent.com/48155922/227082257-03e655d0-ad60-4144-ba56-3df3831484f2.png)
 
@@ -21,10 +21,17 @@ This class is used to place NPCs in the map and trigger their spawn with an [ATr
 * **Disable Despawn**: When the player leaves any of the volumes contained in the Triggers list, a timer will start and at the end of it, the NPC will be despawned, but it will still be able to respawn if the player comes back to its area
 * **Despawn Delay**: Time to wait before despawning the NPC
 
-### Selection buttons
+## Selection buttons
 Group and manage ATDRL_NPCSpawn thanks to these selector buttons.
 
 ![image](https://user-images.githubusercontent.com/48155922/228812806-ec6e99ec-0ec4-440b-9916-339c0dd5d165.png)
+
+# AI
+
+![image](https://user-images.githubusercontent.com/48155922/227083050-f40dd05d-2a45-4a5d-a8fd-542bd4200234.png)
+
+* **AIBehavior**: [Behavior Tree](https://docs.unrealengine.com/5.1/en-US/behavior-tree-in-unreal-engine---overview/) to use
+* **AIBlackboard**: [Blackboard](https://docs.unrealengine.com/5.1/en-US/BlueprintAPI/AI/Components/Blackboard/) to use
 
 ## Patrol
 
@@ -33,20 +40,13 @@ Group and manage ATDRL_NPCSpawn thanks to these selector buttons.
 * **Patrol Target**: Actor to patrol. Can be any actor in the scene, but [ATDRL_AISplineTool](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/ATDRL_AISplineTool) adds a simple way to manage the patrolling state
 * **UseAISplineToolRandomPoints**: When using [ATDRL_AISplineTool](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/ATDRL_AISplineTool) as patrol target, should this AI pick random points on it (true) or follow its natural order (false)?
 
-## AI
-
-![image](https://user-images.githubusercontent.com/48155922/227083050-f40dd05d-2a45-4a5d-a8fd-542bd4200234.png)
-
-* **AIBehavior**: [Behavior Tree](https://docs.unrealengine.com/5.1/en-US/behavior-tree-in-unreal-engine---overview/) to use
-* **AIBlackboard**: [Blackboard](https://docs.unrealengine.com/5.1/en-US/BlueprintAPI/AI/Components/Blackboard/) to use
-
-## Stencil
+# Stencil
 
 ![image](https://user-images.githubusercontent.com/48155922/227083202-b64773b0-4b0f-4bfc-8e6d-02ac3f1cf207.png)
 
 * **Stencil Value**: Stencil value (uint8) to apply to the skeletal mesh (used with GlobalPostProcess).
 
-## Cosmetic
+# Cosmetic
 
 ![image](https://user-images.githubusercontent.com/48155922/227083520-cbd668b6-eb6f-41bd-8d1f-f6e9b160f34e.png)
 
@@ -55,7 +55,7 @@ Group and manage ATDRL_NPCSpawn thanks to these selector buttons.
 * **Physics Asset**: Physics Asset to apply after merging (will use index 0 of Meshes list if null)
 * **Shadow Physics Asset**: Physics Asset for Capsule Shadows to apply after merging (will use index 0 of Meshes list if null)
 
-## Custom Properties
+# Custom Properties
 
 ![image](https://user-images.githubusercontent.com/48155922/227084137-541cb88f-63f4-4f3d-b1c4-e95cbd3fa2e8.png)
 
@@ -73,7 +73,7 @@ Group and manage ATDRL_NPCSpawn thanks to these selector buttons.
 * **string**
 * **vector3D**
 
-## Native Blueprint Events
+# Native Blueprint Events
 
 ![image](https://user-images.githubusercontent.com/48155922/228846141-5ed3f2cd-db85-448e-a07c-a5cb19869d18.png)
 
@@ -83,7 +83,7 @@ Group and manage ATDRL_NPCSpawn thanks to these selector buttons.
 
 **NPCDied**: Fires when the NPC dies.
 
-## Restore function
+# Restore function
 
 You can script your game to restore spawn points when their characters have been killed with a simple blueprint node.
 
