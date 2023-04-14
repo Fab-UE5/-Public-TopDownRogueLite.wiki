@@ -17,3 +17,6 @@ Mathematically, if your projectile is travelling 1m/s (1mm/ms) and your frame ti
 * **Trace Speed**: Travelling speed for this projectile (will determinate trace length each tick, faster = longer)
 * **Bullet Trail**: Bullet Trial Niagara VFX
 * **Trace Channels**: Channels this projectile should trace against
+
+### Niagara trail effects exposed for parameters customizations
+![image](https://user-images.githubusercontent.com/48155922/230240098-b31a908d-4fda-4560-8c09-bf91a70d7398.png)
