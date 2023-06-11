@@ -43,6 +43,29 @@ Initial Config file needed for GAS: [DefaultGameplayTags.ini](https://github.com
 
 ***
 
+`Add this to YourProject.Build.cs (keep plugin folder into the UE installation folder : `
+
+`In your build.cs add "using System.IO;" after "using UnrealBuildTool;"`
+
+        string EnginePath = Path.GetFullPath(Target.RelativeEnginePath);
+
+        PrivateIncludePaths.AddRange(
+        new string[] {
+        Path.Combine(EnginePath, "Plugins/Marketplace/TopDownRogueLite"),
+
+        Path.Combine(EnginePath, "Plugins/Marketplace/TopDownRogueLite/Source/TopDownRogueLite/Public"),
+        Path.Combine(EnginePath, "Plugins/Marketplace/TopDownRogueLite/Source/TopDownRogueLite/Public/Types"),
+        Path.Combine(EnginePath, "Plugins/Marketplace/TopDownRogueLite/Source/TopDownRogueLite/Public/HUD"),
+        Path.Combine(EnginePath, "Plugins/Marketplace/TopDownRogueLite/Source/TopDownRogueLite/Public/Player"),
+        Path.Combine(EnginePath, "Plugins/Marketplace/TopDownRogueLite/Source/TopDownRogueLite/Public/Items"),
+        Path.Combine(EnginePath, "Plugins/Marketplace/TopDownRogueLite/Source/TopDownRogueLite/Public/Projectile"),
+        Path.Combine(EnginePath, "Plugins/Marketplace/TopDownRogueLite/Source/TopDownRogueLite/Public/AI"),
+        Path.Combine(EnginePath, "Plugins/Marketplace/TopDownRogueLite/Source/TopDownRogueLite/Public/Nodes"),
+        Path.Combine(EnginePath, "Plugins/Marketplace/TopDownRogueLite/Source/TopDownRogueLite/Public/GAS"),
+        Path.Combine(EnginePath, "Plugins/Marketplace/TopDownRogueLite/Source/TopDownRogueLite/Public/Gameplay"),
+    });
+
+***
 # Class
 
 ## Character
