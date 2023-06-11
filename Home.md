@@ -23,7 +23,7 @@ Initial Config file needed for GAS: [DefaultGameplayTags.ini](https://github.com
 # C++ Projects
 
 
-`Add this to YourProject.Build.cs : `
+`Add this to YourProject.Build.cs (project folder): `
 
 		PrivateIncludePaths.AddRange(
 		new string[] {
@@ -43,7 +43,7 @@ Initial Config file needed for GAS: [DefaultGameplayTags.ini](https://github.com
 
 ***
 
-`Add this to YourProject.Build.cs (keep plugin folder into the UE installation folder : `
+`Add this to YourProject.Build.cs (UE installation plugin folder) : `
 
 `In your build.cs add "using System.IO;" after "using UnrealBuildTool;"`
 
