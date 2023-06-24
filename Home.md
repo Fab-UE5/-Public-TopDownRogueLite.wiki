@@ -12,7 +12,7 @@ Here you can find all the necessary to start using Top Down Rogue Lite Plugin.
 
 # Discussion
 
-[![image](https://user-images.githubusercontent.com/48155922/229132365-25a106e6-1f63-49c0-a3b6-a9c1bd7f051b.png)](https://discord.gg/DQRFRJMvQJ) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![image](https://user-images.githubusercontent.com/48155922/227110262-94489314-6875-46b9-a678-62396116603b.png)](https://forums.unrealengine.com/t/wip-top-down-rogue-lite-plugin/787639)
+[![Discord](https://user-images.githubusercontent.com/48155922/229132365-25a106e6-1f63-49c0-a3b6-a9c1bd7f051b.png)](https://discord.gg/DQRFRJMvQJ) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![Forum](https://user-images.githubusercontent.com/48155922/227110262-94489314-6875-46b9-a678-62396116603b.png)](https://forums.unrealengine.com/t/wip-top-down-rogue-lite-plugin/787639)
 
 ***
 
