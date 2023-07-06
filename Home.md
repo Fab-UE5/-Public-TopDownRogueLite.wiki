@@ -18,7 +18,7 @@ Here you can find all the necessary to start using Top Down Rogue Lite Plugin.
 
 # Default Gameplay Tags
 
-Initial Config file needed for GAS: [DefaultGameplayTags.ini](https://github.com/Klian326/-Public-TopDownRogueLite/releases/tag/GAS_Tags)
+Initial Config file needed for GAS: [DefaultGameplayTags.ini v0.2.0](https://github.com/Klian326/-Public-TopDownRogueLite/releases/tag/GAS_Tags_v0.2.0)
 
 # C++ Projects
 
