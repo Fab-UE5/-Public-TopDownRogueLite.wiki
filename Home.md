@@ -39,6 +39,9 @@ Initial Config file needed for GAS: [DefaultGameplayTags.ini](https://github.com
 			"../Plugins/TopDownRogueLite/Source/TopDownRogueLite/Public/Nodes",
 			"../Plugins/TopDownRogueLite/Source/TopDownRogueLite/Public/GAS",
 			"../Plugins/TopDownRogueLite/Source/TopDownRogueLite/Public/Gameplay",
+
+			"../Plugins/TopDownRogueLite/Source/TopDownRogueLite/Public/Progressbar", // New!
+			"../Plugins/TopDownRogueLite/Source/TopDownRogueLite/Public/GrenadePouch", // New!
 		});	
 
 ***
@@ -63,6 +66,9 @@ Initial Config file needed for GAS: [DefaultGameplayTags.ini](https://github.com
         Path.Combine(EnginePath, "Plugins/Marketplace/TopDownRogueLite/Source/TopDownRogueLite/Public/Nodes"),
         Path.Combine(EnginePath, "Plugins/Marketplace/TopDownRogueLite/Source/TopDownRogueLite/Public/GAS"),
         Path.Combine(EnginePath, "Plugins/Marketplace/TopDownRogueLite/Source/TopDownRogueLite/Public/Gameplay"),
+
+        Path.Combine(EnginePath, "Plugins/Marketplace/TopDownRogueLite/Source/TopDownRogueLite/Public/Progressbar"), // New!
+        Path.Combine(EnginePath, "Plugins/Marketplace/TopDownRogueLite/Source/TopDownRogueLite/Public/GrenadePouch"), // New!
     });
 
 ***
