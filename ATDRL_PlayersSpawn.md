@@ -10,7 +10,7 @@ This is the main class handling players spawn and respawn.
 
 ![image](https://user-images.githubusercontent.com/48155922/227075339-851556df-762b-4912-8c6c-668846fcfc6a.png)
 
-* **Player Start Tag**: used to determinate which respawn to use on spawn and respawn.
+* **Player Start Tag**: used to determine which respawn to use on spawn and respawn.
 
 [Level Start Spawn](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/ATDRL_GameModeBase#level-start-spawn)
 
