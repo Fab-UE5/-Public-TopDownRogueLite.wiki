@@ -10,6 +10,6 @@ The example project will use this class to trigger the GameUI creation. You can 
 
 ## Level Start Spawn
 
-This value will determinate where the player should spawn when the level starts. (See ATDRL_PlayersSpawn)
+This value will determine where the player should spawn when the level starts. (See ATDRL_PlayersSpawn)
 
 ![image](https://user-images.githubusercontent.com/48155922/227072759-4b4168eb-1498-43b7-9323-1c5d94e70202.png)
