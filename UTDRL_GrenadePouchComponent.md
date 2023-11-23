@@ -40,3 +40,12 @@ v͟o͟i͟d͟ **Add Grenade to Pouch List**: Add specified class and amount to th
 ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **Has Any Grenade of Class**: Return true if the specified class can be found in this pouch
 
 v͟o͟i͟d͟ **Remove Grenades from Pouch**: Will remove a certan amount of grenades from this pouch, by the specified amount
+
+## Blueprint Examples
+
+![image](https://github.com/Klian326/-Public-TopDownRogueLite/assets/48155922/680ace56-9123-4271-b6bb-e5a36c314a31)
+
+![image](https://github.com/Klian326/-Public-TopDownRogueLite/assets/48155922/c4a2f2f0-ae63-4bf4-9188-88d42b14b03b)
+
+![image](https://github.com/Klian326/-Public-TopDownRogueLite/assets/48155922/19b5f241-1fa8-4be6-b48c-9eba88210a31)
+
