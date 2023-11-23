@@ -5,7 +5,7 @@ Parent: [AActor](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Engine/Game
 World persistent actor, spawned after the explosion (i.e. Fire)
 
 ## Fire Example (Blueprint)
-## Variables
+## Blueprint Variables (*except LifeTime)
 ![image](https://github.com/Klian326/-Public-TopDownRogueLite/assets/48155922/413372ff-342c-4fd5-8b18-f074abe920d8)
 ## Particle Data
 Thanks to the Niagara System it is possible to gather many different data about the ongoing simulation, and use them into your blueprint. In this case, it's been used a callback function to expose the position of each individual particle.
