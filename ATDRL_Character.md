@@ -101,4 +101,29 @@ Used to set the Current Health on spawn and place a limit when the character get
 ![image](https://user-images.githubusercontent.com/48155922/226831334-0ff2cdcc-8e57-4857-af2d-5eb07774d28c.png)
 ![image](https://user-images.githubusercontent.com/48155922/226831454-c6ba15cf-b982-4fc5-ae6e-00cd10cf97eb.png)
 
+## Grenades
 
+See: [UTDRL_GrenadePouchComponent](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/UTDRL_GrenadePouchComponent), [ATDRL_GrenadeBase](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/ATDRL_GrenadeBase) and [ATDRL_GrenadePersistentActor](https://github.com/Klian326/-Public-TopDownRogueLite/wiki/ATDRL_GrenadePersistentActor)
+
+### Variables:
+![Icon_Pointer](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b0fe1b1f-058f-4395-8100-18552b44ba64) **Grenade Aim Trail System**: Niagara effect used to preview the trajectory while throwing a grenade
+
+![image](https://github.com/Klian326/-Public-TopDownRogueLite/assets/48155922/05ce7bad-d61c-4203-98d9-ea35c2ad4e8a)
+
+### Functions:
+![image](https://github.com/Klian326/-Public-TopDownRogueLite/assets/48155922/73631009-19a3-47a8-b6c7-db77de1e7874)
+
+![Icon_Float](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/594a34a8-a22c-41ee-b735-008ad1d199f9) **GetThrowingGrenadeForceMultiplier**: Return current force multiplier when throwing a grenade
+v͟o͟i͟d͟ **SetThrowingGrenadeForceMultiplier**: Set force multiplier when throwing a grenade, act as an input
+v͟o͟i͟d͟ **StartThrowingGrenade**: Begin trajectory prevision process
+v͟o͟i͟d͟ **StopThrowingGrenade**: End trajectory prevision process without, stops throwing
+![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **IsThrowingGrenade**: Return true if the character is currently throwing a grenade
+![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) **ShouldHoldThrowingAnimation**: Return true if the character is currently holding the grenade and the trajectory prevision process is running, mainly used for animation purposes
+![Icon_Class](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/3e55b4b3-1df8-4ecf-b107-a11277ccd3fb) **GetSelectedGrenadeClass**: Return selected grenade class
+![Icon_Int32](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/48ccc5d3-6c60-497e-b918-bb7d90c59fcc) **GetSelectedGrenadeAmount**: Return amount of grenade in the inventory
+![Icon_Int32](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/48ccc5d3-6c60-497e-b918-bb7d90c59fcc) **GetSelectedGrenadeSlot**: Return currently selected grenade slot
+v͟o͟i͟d͟ **SelectGrenade**: Select grenade by slot index
+v͟o͟i͟d͟ **ThrowGrenade**: Throw action
+
+OnGrenadeThrown
+OnIsThrowingGrenadeChanged
