@@ -37,3 +37,24 @@ Similarly to other classes (i.e. [ATDRL_Item](https://github.com/Klian326/-Publi
 ![Icon_Pointer](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b0fe1b1f-058f-4395-8100-18552b44ba64) **Explosion Effect**: Grenade explosion effect (Niagara)
 
 ![Icon_Pointer](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b0fe1b1f-058f-4395-8100-18552b44ba64) **Explosion sound effect**: Grenade explosion sound effect
+
+## Blueprint Examples
+
+![image](https://github.com/Klian326/-Public-TopDownRogueLite/assets/48155922/816260f2-b39d-45d3-bab1-830e4539fc4a)
+
+### Glowstick
+![image](https://github.com/Klian326/-Public-TopDownRogueLite/assets/48155922/660eb534-d123-4431-9ac4-515ff842150f)
+
+It's just a ATDRL_GrenadeBase with a light attached to it.
+
+### Grenade Base
+![image](https://github.com/Klian326/-Public-TopDownRogueLite/assets/48155922/e40ea667-bcfd-4121-8b7e-8904a264ef63)
+
+Most basic grenade class you can think of. When exploding, it will apply a radial damage and a radial field (used to trigger chaos destructions)
+
+### Molotov
+![image](https://github.com/Klian326/-Public-TopDownRogueLite/assets/48155922/f6412174-de43-42a9-8f10-6f5b62159beb)
+
+Very similar to Grenade Base, but this class overrides the explosion timer and triggers the explosion on hit event.
+It will also spawn the persistent class "fire"
+
